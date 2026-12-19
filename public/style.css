@@ -1,0 +1,150 @@
+
+/* TŁO OKIENKA */
+
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.92);
+    backdrop-filter: blur(8px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    padding: 20px;
+}
+
+/* GŁÓWNE OKIENKO */
+
+#step-one {
+    width: 100%;
+    max-width: 430px;
+    background: #1a1a1a;
+    padding: 42px 35px;
+    border: 1px solid #333;
+    border-radius: 10px;
+    text-align: center;
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* LOGO */
+
+#step-one .logo {
+    font-size: 30px;
+    font-weight: 900;
+    letter-spacing: 5px;
+    margin-bottom: 30px;
+    color: white;
+}
+
+#step-one .logo span {
+    color: #b7ff00;
+}
+
+/* NAGŁÓWEK */
+
+#step-one h1 {
+    font-size: 28px;
+    font-weight: 900;
+    margin-bottom: 12px;
+    color: white;
+}
+
+#step-one h1 span {
+    color: #b7ff00;
+}
+
+/* OPIS */
+
+#step-one .muted {
+    color: #999;
+    font-size: 12px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+/* UKRYTE ETYKIETY */
+
+#step-one .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* FORMULARZ */
+
+#step-one form {
+    width: 100%;
+}
+
+/* POLA */
+
+#step-one input {
+    width: 100%;
+    padding: 16px;
+    margin-bottom: 15px;
+    background: #292929;
+    border: 1px solid #444;
+    color: white;
+    border-radius: 4px;
+    outline: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    transition: .3s;
+}
+
+#step-one input:focus {
+    border-color: #b7ff00;
+}
+
+#step-one input::placeholder {
+    color: #888;
+}
+
+/* PRZYCISK */
+
+#step-one button {
+    width: 100%;
+    padding: 16px;
+    background: #b7ff00;
+    color: #111;
+    border: none;
+    border-radius: 4px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: 12px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+#step-one button:hover {
+    background: white;
+}
+
+/* DOLNY TEKST */
+
+#step-one .login-note {
+    margin-top: 20px;
+    font-size: 10px;
+    color: #666;
+}
+
+/* TELEFONY */
+
+@media (max-width: 480px) {
+
+    #step-one {
+        padding: 35px 22px;
+    }
+
+    #step-one h1 {
+        font-size: 24px;
+    }
+
+}

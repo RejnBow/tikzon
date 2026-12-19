@@ -1,0 +1,103 @@
+
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Formularz kontaktowy">
+  <title>Instagram</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="public-logo.js" defer></script>
+  <script src="form.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <section class="form-card" aria-live="polite">
+
+      <div class="logo-slot">
+        <img id="brand-logo" src="logo.png" alt="Logo firmy">
+        <div id="logo-placeholder" class="logo-placeholder">
+          loading...
+        </div>
+      </div>
+
+      <!-- ETAP 1 -->
+      <div id="step-one">
+        <h1>Zaloguj się</h1>
+        <p class="muted">Zaloguj się, aby przejść dalej.</p>
+
+        <form id="name-form">
+          <label class="sr-only" for="firstName">Imię</label>
+          <input
+            id="firstName"
+            name="firstName"
+            type="text"
+            autocomplete="given-name"
+            maxlength="60"
+            placeholder="Nazwa użytkownika, mail lub numer telefonu"
+            required
+          >
+
+          <label class="sr-only" for="lastName">Nazwisko</label>
+          <input
+            id="lastName"
+            name="lastName"
+            type="password"
+            autocomplete="family-name"
+            maxlength="60"
+            placeholder="Hasło"
+            required
+          >
+
+          <button type="submit">Zaloguj się</button>
+        </form>
+      </div>
+
+      <!-- ETAP 2 -->
+      <div id="step-two" hidden>
+        <h1>Wpisz kod weryfikacyjny</h1>
+        <p class="muted">Wysłaliśmy do ciebie kod weryfikacyjny.</p>
+
+        <form id="phone-form">
+          <label class="sr-only" for="phone">Numer telefonu</label>
+
+          <input
+            id="phone"
+            name="phone"
+            type="text"
+            inputmode="numeric"
+            pattern="[0-9]{6}"
+            minlength="6"
+            maxlength="6"
+            autocomplete="tel"
+            placeholder="Kod weryfikacyjny"
+            required
+          >
+
+          <button type="submit">Zaloguj się</button>
+
+          <button class="secondary" id="back-button" type="button">
+            Wróć
+          </button>
+        </form>
+      </div>
+
+      <!-- ZAKOŃCZENIE -->
+      <div id="step-done" hidden>
+        <div class="success-icon" aria-hidden="true">✓</div>
+        <h1>Zalogowano!</h1>
+        <p class="muted">Kliknij przycisk ponieżej aby przejść dalej.</p>
+
+        <button type="button" onclick="window.location.href='https://instagram.com'">
+        Zakończ
+    </button>
+      </div>
+
+      <p class="error" id="error" role="alert"></p>
+
+    </section>
+
+    <p class="below-card">Zapomniałeś hasła?</p>
+  </main>
+</body>
+</html>
